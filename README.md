@@ -26,6 +26,7 @@ Software engineer focused on **secure development, cloud architecture, and depen
 
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
+| **[Wireflow Systems](https://github.com/uturuncuayaku/wireflow-systems)** | `Docker` `Keycloak` `PostgreSQL` `Garage` `Next.js` | Self-hosted enterprise identity & app ecosystem with OIDC/PKCE SSO, encrypted `__Host-` session cookies, RBAC, isolated parallel Vitest suite, and NIST SP 800-171 Rev. 3 mapping. |
 | **[Personal Page](https://github.com/uturuncuayaku/personal-gitpage-site)** ([Live ↗](https://uturuncuayaku.github.io/personal-gitpage-site/)) | `HTML5` `CSS3` `JavaScript` `Canvas` | Interactive 3D glassmorphic portfolio featuring live visualizers for **C++ Memory**, **DNS Server**, **RBAC/IdP**, **TLS 1.3**, and **Threads/Concurrency**. |
 | **[Ajaia Online Text Editor](https://github.com/uturuncuayaku/Ajaia-Online-Text-Editor)** ([Live ↗](https://ajaia-online-text-editor.vercel.app/)) | `Next.js` `Prisma` `Tiptap` `Tailwind` | Full-stack collaborative document editor with multi-user role permissions, `.txt`/`.md` parsing, integration tests, and Keycloak OIDC/PKCE branch exploration. |
 | **[DOSBox Staging — MS-DOS APPEND](https://github.com/uturuncuayaku/dosbox-staging)** | `C++` `Systems` `CodePath AI301` | Forked and researched a 500K+ LOC C++ emulator to trace file open/close semantics against reverse-engineered MS-DOS `APPEND` behavior. |
