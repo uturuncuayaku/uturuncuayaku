@@ -7,7 +7,6 @@ Secure Systems · C++ & Concurrency · Cloud Architecture · Full-Stack Web
 
 [![Portfolio](https://img.shields.io/badge/Live_Portfolio-Personal_Page-86efac?style=for-the-badge&logo=googlechrome&logoColor=111827)](https://uturuncuayaku.github.io/personal-gitpage-site/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Andres_Trujillo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andres-trujillo-3941b51a1)
-[![Ajaia Demo](https://img.shields.io/badge/Live_App-Ajaia_Editor-93c5fd?style=for-the-badge&logo=vercel&logoColor=111827)](https://ajaia-online-text-editor.vercel.app/)
 
 </div>
 
@@ -28,7 +27,6 @@ Software engineer focused on **secure development, cloud architecture, and depen
 | :--- | :--- | :--- |
 | **[Wireflow Systems](https://github.com/uturuncuayaku/wireflow-systems)** | `Docker` `Keycloak` `PostgreSQL` `Garage` `Next.js` | Self-hosted enterprise identity & app ecosystem with OIDC/PKCE SSO, encrypted `__Host-` session cookies, RBAC, isolated parallel Vitest suite, and NIST SP 800-171 Rev. 3 mapping. |
 | **[Personal Page](https://github.com/uturuncuayaku/personal-gitpage-site)** ([Live ↗](https://uturuncuayaku.github.io/personal-gitpage-site/)) | `HTML5` `CSS3` `JavaScript` `Canvas` | Interactive 3D glassmorphic portfolio featuring live visualizers for **C++ Memory**, **DNS Server**, **RBAC/IdP**, **TLS 1.3**, and **Threads/Concurrency**. |
-| **[Ajaia Online Text Editor](https://github.com/uturuncuayaku/Ajaia-Online-Text-Editor)** ([Live ↗](https://ajaia-online-text-editor.vercel.app/)) | `Next.js` `Prisma` `Tiptap` `Tailwind` | Full-stack collaborative document editor with multi-user role permissions, `.txt`/`.md` parsing, integration tests, and Keycloak OIDC/PKCE branch exploration. |
 | **[DOSBox Staging — MS-DOS APPEND](https://github.com/uturuncuayaku/dosbox-staging)** | `C++` `Systems` `CodePath AI301` | Forked and researched a 500K+ LOC C++ emulator to trace file open/close semantics against reverse-engineered MS-DOS `APPEND` behavior. |
 | **Secure Development Suite** | `C/C++` `SQLite` `Java` `SQL` | Buffer overflow mitigation with boundary checks, XOR cipher with assertions, parameterized SQLite SQLi defense, and a 10-principle Secure Development Policy. |
 | **Q&A Portal: Serverless Migration** | `AWS Lambda` `API GW` `DynamoDB` `Node.js` | Migrated a Dockerized Node.js/MongoDB Q&A app to AWS serverless while preserving full REST API compatibility. |
