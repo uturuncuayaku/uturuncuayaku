@@ -17,7 +17,7 @@ Secure Systems · C++ & Concurrency · Cloud Architecture · Full-Stack Web
 Software engineer focused on **secure development, cloud architecture, and dependable delivery**. I have built secure-coding artifacts and policy across **C/C++, Java, and SQL**, migrated containerized services to **AWS serverless**, and researched **C++ emulator file handling** for CodePath's AI Engineering Capstone. Seven years in high-volume logistics operations at Amazon have built a deadline-driven, delivery-first engineering mindset.
 
 - **Current Focus:** C++ systems & concurrency, Identity & Access Management (OIDC/PKCE, RBAC), TLS 1.3, and full-stack TypeScript/Next.js.
-- **Open-Source & Coursework:** CodePath AI301 Open-Source Capstone (Summer 2026) · [Udacity Frontend Fundamentals](https://github.com/uturuncuayaku/Udacity-Frontend-Web-Fundamentals)
+- **Open-Source & Coursework:** [CodePath AI301 Open-Source Capstone (Summer 2026)](https://github.com/uturuncuayaku/AI301-AI-Open-Source-Capstone) · [Udacity Frontend Fundamentals](https://github.com/uturuncuayaku/Udacity-Frontend-Web-Fundamentals)
 
 ---
 
@@ -27,7 +27,7 @@ Software engineer focused on **secure development, cloud architecture, and depen
 | :--- | :--- | :--- |
 | **[Wireflow Systems](https://github.com/uturuncuayaku/wireflow-systems)** | `Docker` `Keycloak` `PostgreSQL` `Garage` `Next.js` | Self-hosted enterprise identity & app ecosystem with OIDC/PKCE SSO, encrypted `__Host-` session cookies, RBAC, isolated parallel Vitest suite, and NIST SP 800-171 Rev. 3 mapping. |
 | **[Personal Page](https://github.com/uturuncuayaku/personal-gitpage-site)** ([Live ↗](https://uturuncuayaku.github.io/personal-gitpage-site/)) | `HTML5` `CSS3` `JavaScript` `Canvas` | Interactive 3D glassmorphic portfolio featuring live visualizers for **C++ Memory**, **DNS Server**, **RBAC/IdP**, **TLS 1.3**, and **Threads/Concurrency**. |
-| **[DOSBox Staging — MS-DOS APPEND](https://github.com/uturuncuayaku/dosbox-staging)** | `C++` `Systems` `CodePath AI301` | Forked and researched a 500K+ LOC C++ emulator to trace file open/close semantics against reverse-engineered MS-DOS `APPEND` behavior. |
+| **[DOSBox Staging — MS-DOS APPEND](https://github.com/uturuncuayaku/AI301-AI-Open-Source-Capstone)** ([PR Branch ↗](https://github.com/uturuncuayaku/dosbox-staging/tree/pr-append)) | `C++` `Systems` `CodePath AI301` | Implemented native MS-DOS `APPEND` command and VFS hooks in a 500K+ LOC C++ emulator with Google Test coverage and maintainer review. |
 | **Secure Development Suite** | `C/C++` `SQLite` `Java` `SQL` | Buffer overflow mitigation with boundary checks, XOR cipher with assertions, parameterized SQLite SQLi defense, and a 10-principle Secure Development Policy. |
 | **Q&A Portal: Serverless Migration** | `AWS Lambda` `API GW` `DynamoDB` `Node.js` | Migrated a Dockerized Node.js/MongoDB Q&A app to AWS serverless while preserving full REST API compatibility. |
 | **Treasure Hunt AI (Deep Q-Learning)** | `Python` `TensorFlow` `Keras` | Trained a deep reinforcement learning agent to **97%+** maze completion using experience replay and epsilon-greedy exploration. |
