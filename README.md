@@ -17,7 +17,6 @@ Secure Systems · C++ Systems · Cloud Architecture · Full-Stack Web
 Software engineer focused on **secure development, cloud architecture, and dependable delivery**. I have built secure-coding artifacts and policy across **C/C++, Java, and SQL**, migrated containerized services to **AWS serverless**, and researched **C++ emulator file handling** for CodePath's AI Engineering Capstone. Experience in high-volume Amazon logistics has built a deadline-driven, delivery-first engineering mindset.
 
 - **Current Focus:** C++ systems, Identity & Access Management (OIDC/PKCE, RBAC), TLS 1.3, and full-stack TypeScript/Next.js.
-- **Open-Source & Coursework:** [CodePath AI301 Open-Source Capstone (Summer 2026)](https://github.com/uturuncuayaku/AI301-AI-Open-Source-Capstone) · [Udacity Frontend Fundamentals](https://github.com/uturuncuayaku/Udacity-Frontend-Web-Fundamentals)
 
 ---
 
