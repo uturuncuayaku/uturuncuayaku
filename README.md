@@ -3,7 +3,7 @@
 # Andres Trujillo
 
 **Software Engineer · B.S. Computer Science, Software Engineering (SNHU 2026)**  
-Secure Systems · C++ & Concurrency · Cloud Architecture · Full-Stack Web
+Secure Systems · C++ Systems · Cloud Architecture · Full-Stack Web
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-uturuncuayaku.github.io-0f172a?style=flat-square&logo=googlechrome&logoColor=86efac)](https://uturuncuayaku.github.io/personal-gitpage-site/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Andres_Trujillo-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andres-trujillo-3941b51a1)
@@ -16,7 +16,7 @@ Secure Systems · C++ & Concurrency · Cloud Architecture · Full-Stack Web
 
 Software engineer focused on **secure development, cloud architecture, and dependable delivery**. I have built secure-coding artifacts and policy across **C/C++, Java, and SQL**, migrated containerized services to **AWS serverless**, and researched **C++ emulator file handling** for CodePath's AI Engineering Capstone. Seven years in high-volume logistics operations at Amazon have built a deadline-driven, delivery-first engineering mindset.
 
-- **Current Focus:** C++ systems & concurrency, Identity & Access Management (OIDC/PKCE, RBAC), TLS 1.3, and full-stack TypeScript/Next.js.
+- **Current Focus:** C++ systems, Identity & Access Management (OIDC/PKCE, RBAC), TLS 1.3, and full-stack TypeScript/Next.js.
 - **Open-Source & Coursework:** [CodePath AI301 Open-Source Capstone (Summer 2026)](https://github.com/uturuncuayaku/AI301-AI-Open-Source-Capstone) · [Udacity Frontend Fundamentals](https://github.com/uturuncuayaku/Udacity-Frontend-Web-Fundamentals)
 
 ---
