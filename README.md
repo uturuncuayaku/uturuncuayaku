@@ -2,10 +2,9 @@
 
 # Andres Trujillo
 
-**Software Engineer · B.S. Computer Science, Software Engineering (SNHU 2026 · 3.9 GPA)**  
+**Software Engineer · B.S. Computer Science, Software Engineering (SNHU 2026)**  
 Secure Systems · C++ & Concurrency · Cloud Architecture · Full-Stack Web
 
-[![Portfolio](https://img.shields.io/badge/Live_Portfolio-Personal_Page-86efac?style=for-the-badge&logo=googlechrome&logoColor=111827)](https://uturuncuayaku.github.io/personal-gitpage-site/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Andres_Trujillo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andres-trujillo-3941b51a1)
 
 </div>
@@ -60,9 +59,16 @@ Software engineer focused on **secure development, cloud architecture, and depen
 
 ---
 
-### Education & Experience
+### Education
 
-- **Southern New Hampshire University** — B.S. Computer Science, Software Engineering *(2026 · GPA 3.9)*
-- **Syracuse University** — Honors Program, Foreign Languages & Culture *(Study Abroad: Madrid, Spain & Beijing, China)*
-- **Amazon.com, LLC** — Delivery Warehouse Associate *(2019–Present)* · High-volume logistics sorting & deadline-critical operations
-- **Veho / Uber** — Independent Delivery Partner *(2026–Present)*
+- **Southern New Hampshire University** — B.S. Computer Science, Software Engineering *(Graduated 2026)*
+- **Syracuse University Honors** — Foreign Languages & Culture *(Madrid, Spain; Beijing, China)*
+- **Rochester Institute of Technology** — Information Technology *(In Progress)*
+- **Certifications:** [Udacity Frontend Fundamentals](https://github.com/uturuncuayaku/Udacity-Frontend-Web-Fundamentals) · [CodePath AI Engineering Capstone](https://github.com/uturuncuayaku/AI301-AI-Open-Source-Capstone) *(Summer 2026)*
+
+---
+
+### Employment
+
+- **Amazon.com, LLC** — Last Mile Warehouse Associate *(2019–Present)* · Managed high-volume package sorting and delivery logistics in a fast-paced sort station.
+- **Independent Delivery Partner** — Veho, Uber, Spark *(Part-time · 2026–Present)*
