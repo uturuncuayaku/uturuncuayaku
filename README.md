@@ -5,7 +5,8 @@
 **Software Engineer · B.S. Computer Science, Software Engineering (SNHU 2026)**  
 Secure Systems · C++ & Concurrency · Cloud Architecture · Full-Stack Web
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Andres_Trujillo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andres-trujillo-3941b51a1)
+[![Portfolio](https://img.shields.io/badge/Portfolio-uturuncuayaku.github.io-0f172a?style=flat-square&logo=googlechrome&logoColor=86efac)](https://uturuncuayaku.github.io/personal-gitpage-site/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Andres_Trujillo-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andres-trujillo-3941b51a1)
 
 </div>
 
